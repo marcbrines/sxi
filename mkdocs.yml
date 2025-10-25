@@ -1,0 +1,9 @@
+site_name: My Docs
+theme:
+  name: mkdocs
+nav:
+  - Inici: index.md
+  - Kea: kea-dhcp-Marc/kea-dhcp-Marc.md
+  - isc: isc-dhcp/isc-dhcp.md
+  - mikrotik: configuració-dhcp-mikrotik/configuració-dhcp-mikrotik.md
+  - windows22: wndowssrv_Marc/wndowssrv_Marc.md
